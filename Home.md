@@ -118,7 +118,7 @@ base de datos:</font></strong></p>
 	<li><p><font face="Quicksand">Informe explicativo max 2 hojas (PDF)
 	con los cambios realizados y decisiones de diseño.</font></p>
 </ul>
-<p><strong><font face="Quicksand">Rúbrica de Evaluación (sobre 100
+<p><strong><font face="Quicksand">Rúbrica de Evaluación (100
 puntos):</font></strong></p>
 
 Criterio | Puntaje
