@@ -10,4 +10,4 @@ dump DB
 [DB Raw](https://github.com/pumanzor/db2025/blob/main/trabajo_final/dreamhome_raw.sql)
 
 Archivo dataset:
-[dataset](https://github.com/pumanzor/db2025/blob/main/trabajo_final/dreamhome_raw.sql)
+[dataset](https://github.com/pumanzor/db2025/blob/main/trabajo_final/reset_and_populate_dreamhome.sql)
