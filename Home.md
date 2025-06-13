@@ -1,1 +1,7 @@
 Welcome to the db2025 wiki!
+
+DB admin
+URL: http://190.97.171.13/phpmyadmin
+
+App
+URL: http://190.97.171.13/nombre_de_pila
